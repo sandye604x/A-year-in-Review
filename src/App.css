@@ -1,15 +1,15 @@
 body{
   font-family:Inter,sans-serif;
 }
-.hero {
-  background-image: url("./public/Background.jpg");
+.App {
+  background-image: url("./images/Background.jpg");
   background-size: cover;
   min-height:100vh;
   background-position: center;
   background-repeat: no-repeat;
 }
 
-.hero h1 {
+.App h1 {
   font-size:36px;
   font-weight:400;
   color:#F9F2FA;
@@ -17,7 +17,7 @@ body{
   margin-top:100px;
 }
 
-.hero p {
+.App p {
   font-size: 160px;
   font-weight:600;
   line-height:1;
@@ -27,10 +27,21 @@ body{
 
 .gradient-text {
   background-color:#080E2B;
-  background-image:linear-gradient(90deg,#FF5F7E 20%, yellow 40%,#B000C8 50%);
+  background-image:linear-gradient(90deg, #FF5F7E 35%,yellow 45%,#ff7895 55%,#B000C8 90%);
   background-size:100%;
   background-repeat:no-repeat;
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.carousel {
+  width: 600px;
+  height:500px;
+  display: block;
+  margin: 30px auto; 
+  display:flex;
+  justify-content:center;
+  align-items:center;
 }
