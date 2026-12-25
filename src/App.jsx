@@ -16,9 +16,9 @@ function App() {
             </header>
 
         <section>
-          <div className="carousel">
+       
             <Carousel />
-          </div>
+         
         </section>
        
          </div>

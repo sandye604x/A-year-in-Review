@@ -1,6 +1,7 @@
 body{
   font-family:Inter,sans-serif;
 }
+
 .App {
   background-image: url("./images/Background.jpg");
   background-size: cover;
@@ -36,12 +37,3 @@ body{
   color: transparent;
 }
 
-.carousel {
-  width: 600px;
-  height:500px;
-  display: block;
-  margin: 30px auto; 
-  display:flex;
-  justify-content:center;
-  align-items:center;
-}
